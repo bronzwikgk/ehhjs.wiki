@@ -11,31 +11,38 @@ Creative Professionals.
 A unique product, that allows users to work efficiently, by integrating their different services and data channels, while bringing it all in one single action space.
 
 
+
 ***
 
-ehh intro film concept Ver O.1.
+1. ehh intro film concept Ver O.1.
+
+The film revolves around the idea of getting things done efficiently.
+Interspersed with graphics and stock footage, the film intends to excite users enough to go to the website.
+
+Script Draft : 
+
 
 
 
 
 vo: There are only 2 kinds of professionals, one is efficient and the second who want to be lazy, lethargic, etc etc.
 
-[ everything happens here ] is built for the first kind.
+Vo : [ everything happens here ] is built for the first kind.
 
-Alternative  : Our user’s are first kind. 
-They like to get things done quickly. 
+Vo Alternative: Our users are the first kind. They like to get things done quickly. 
 
-Literally, ab her karma click par Chatham.
+Vo: Literally, ab her karma click par, khatham.
 
-With ehh on your side, you can easily 
+Vo: With ehh on your side, you can easily.
 
-capture ideas
-create documents or read books
-Scribble a design, or a full fledged art work
-Be it still or a video.
+Vo + Super + Graphics : capture ideas,
+Vo + Super + Graphics: create documents or read books
+Vo + Super + Graphics: Scribble a design, or a full-fledged art-work
+Be it still or a video. 
+Super: * This video was is created from an idea to publish done in ehh. No other software was used.
 
-Our promise, single tab, ultra smooth, rocket speed experience.
-built from scratch & for Creative professional.*no hidden spy-bots.
+Our promise, single tab, ultra-smooth, rocket speed experience.
+built from scratch & for Creative Professional.*no hidden spy-bots.
 
 Introducing
 
