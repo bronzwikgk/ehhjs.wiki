@@ -25,11 +25,11 @@ Script Draft :
 
 
 
-vo: There are only 2 kinds of professionals, one is efficient and the second who want to be lazy, lethargic, etc etc.
+vo: There are only 2 kinds of professionals, one who is efficient and the second..hmm let's not talk about him.
 
 Vo : [ everything happens here ] is built for the first kind.
 
-Vo Alternative: Our users are the first kind. They like to get things done quickly. 
+Vo Alternative: Our users are the first kind. They like to get things done quickly, smartly and efficiently. 
 
 Vo: Literally, ab her karma click par, khatham.
 
