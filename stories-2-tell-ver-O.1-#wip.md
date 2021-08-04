@@ -36,9 +36,9 @@ Vo: Literally, ab her karma click par, khatham.
 Vo: With ehh on your side, you can easily.
 
 Vo + Super + Graphics : capture ideas,
-Vo + Super + Graphics: create documents or read books
-Vo + Super + Graphics: Scribble a design, or a full-fledged art-work
-Be it still or a video. 
+Vo + Super + Graphics: Create documents or read books
+Vo + Super + Graphics: Scribble a design or a full-fledged art-work
+Vo + Super + Graphics: Be it still or a video. 
 Super: * This video was is created from an idea to publish done in ehh. No other software was used.
 
 Our promise, single tab, ultra-smooth, rocket speed experience.
@@ -50,19 +50,24 @@ Introducing
 
 Made in India. Made for India.
 
-By the way, 
+And By the way, 
 
-Besides making webApps and websites,
+Besides making web apps and websites with it,
 
-You can easily access your data across your entire data channels.
+One can easily integrate their external services, profiles, feeds, and files.
 
-To signup & join the tribe while getting access to worlds largest template library in making.
+To signup & join the tribe while getting access to world's largest template library in making.
 
 Self Invite for free.
 
 
+***
 
-ehh short story : inception
 
-since the inception os shunya, humanity has progressed while transacting time, effort, and money.
-At the concept level, none of the three are commodity by them self.
+ehh short story: inception
+
+since the inception of shunya, humanity has progressed while transacting time, effort, and money.
+At the concept level, none of the three are commodities by themself.
+Introducing a commodity that you can trade and make money.
+[ ehh ] NFT licenses.
+
