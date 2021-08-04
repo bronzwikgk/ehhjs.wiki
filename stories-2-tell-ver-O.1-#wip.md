@@ -1,4 +1,5 @@
-## Objective: To entice visitors and audience to our signup by clicking on the self invite.
+## Objective:
+To entice visitors and audience to our signup by clicking on the self invite.
 
 ## Audience:  Creative Professionals.
 
