@@ -64,10 +64,16 @@ Self Invite for free.
 ***
 
 
-ehh short story: inception
+ehh.NFT short story: inception
+
 
 since the inception of shunya, humanity has progressed while transacting time, effort, and money.
 At the concept level, none of the three are commodities by themself.
 Introducing a commodity that you can trade and make money.
 [ ehh ] NFT licenses.
+Buy it now at the current price, sell it whenever you feel fit.
+Only On [ ehh ] market place.
+Please do read the documentation in detail before purchasing the NFT's.
+
+
 
